@@ -1,0 +1,27 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.8.2
+python-dotenv==1.0.1
+
+# AI / LLM
+langchain==0.3.0
+langchain-groq==0.2.0
+langgraph==0.2.27
+pydantic-settings==2.5.2
+sentence-transformers==2.2.2
+
+# Database
+supabase==2.9.0
+neo4j==5.25.0
+
+# RAG
+langchain-community==0.3.0
+PyMuPDF==1.24.0
+
+# HTTP
+httpx==0.27.0
+aiohttp==3.10.0
+
+# Utils
+python-multipart==0.0.9
